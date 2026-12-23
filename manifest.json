@@ -1,0 +1,18 @@
+{
+  "name": "Glass Player — Offline MP3 Player",
+  "short_name": "Glass Player",
+  "description": "Offline-first MP3 player with iOS 26 Liquid Glass UI, custom themes, equalizer, playlists, and lock screen controls.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#010308",
+  "theme_color": "#010308",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
